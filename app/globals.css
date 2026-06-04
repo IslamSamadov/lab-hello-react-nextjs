@@ -1,0 +1,22 @@
+.out-of-stock {
+  opacity: 0.5;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.badge-in-stock {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.badge-out-of-stock {
+  background-color: #f8d7da;
+  color: #721c24;
+}
